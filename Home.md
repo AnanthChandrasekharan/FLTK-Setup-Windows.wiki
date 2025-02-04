@@ -1,5 +1,3 @@
-Here’s how you can format your **installation and uninstallation guide** for FLTK **GitHub documentation**, similar to a `README.md` or a `wiki` entry.
-
 ---
 
 # **FLTK 1.4.1 Installation Guide (Windows)**
@@ -139,5 +137,3 @@ For a **custom install path**, delete that directory instead.
 If you face any issues, check the **FLTK documentation** at [https://www.fltk.org/](https://www.fltk.org).  
 
 ---
-
-This `README.md`-style guide is **GitHub-friendly**, using **Markdown formatting**, **code blocks**, and clear step-by-step instructions. Let me know if you want any improvements! 🚀
