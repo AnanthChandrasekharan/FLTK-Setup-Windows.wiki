@@ -132,8 +132,3 @@ For a **custom install path**, delete that directory instead.
 3. **Uninstall** → Use `install_manifest.txt` or manually delete the FLTK directory.
 
 ---
-
-🎯 **FLTK is now installed!** You're ready to build FLTK-based applications. 🚀  
-If you face any issues, check the **FLTK documentation** at [https://www.fltk.org/](https://www.fltk.org).  
-
----
